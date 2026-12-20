@@ -4,7 +4,7 @@
     ///     Permissions that admins can have.
     /// </summary>
     [Flags]
-    public enum AdminFlags : uint
+    public enum AdminFlags : ulong
     {
         None = 0,
 
