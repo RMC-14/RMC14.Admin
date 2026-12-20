@@ -46,7 +46,15 @@ namespace SS14.Admin
                 return;
             }
 
-            var flags = AdminHelper.GetStringFlags(adminData);
+            var flags = AdminHelper.GetStringFlags(adminData).ToList();
+
+            if (adminData.Suspended || !flags.Contains("WEBADMIN"))
+            {
+                ctx.Response.Redirect(_linkGenerator.GetUriByPage(ctx.HttpContext, "/LoginFailed")!);
+
+                ctx.HandleResponse();
+                return;
+            }
 
             foreach (var flag in flags)
             {
