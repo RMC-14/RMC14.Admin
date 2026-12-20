@@ -125,8 +125,40 @@
         NameColor = 1 << 21,
 
         /// <summary>
+        ///     Lets you to administer commendations.
+        /// </summary>
+        Commendations = 1 << 29,
+
+        /// <summary>
+        ///     Lets you use the mentor help system.
+        /// </summary>
+        MentorHelp = 1 << 30,
+
+        /// <summary>
         ///     Dangerous host permissions like scsi.
         /// </summary>
         Host = 1u << 31,
+
+        // RMC Permissions
+
+        /// <summary>
+        ///     Test Commands
+        /// </summary>
+        RMCMaintainer = 1ul << 32,
+
+        /// <summary>
+        ///     Admin Ghost
+        /// </summary>
+        AdminGhost = 1ul << 33,
+
+        /// <summary>
+        ///     Segmented Ban and Unban for finer permission control. Anyone with +UNBAN should have +BAN.
+        /// </summary>
+        Unban = 1ul << 34,
+
+        /// <summary>
+        ///     Flag for login gate to RMC14.Admin.
+        /// </summary>
+        WebAdmin = 1ul << 35,
     }
 }
